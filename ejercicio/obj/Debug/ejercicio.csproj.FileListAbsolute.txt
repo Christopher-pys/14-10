@@ -1,0 +1,10 @@
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\bin\Debug\ejercicio.exe.config
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\bin\Debug\ejercicio.exe
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\bin\Debug\ejercicio.pdb
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\bin\Debug\pruebabibioteca.dll
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\bin\Debug\pruebabibioteca.pdb
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\obj\Debug\ejercicio.csproj.AssemblyReference.cache
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\obj\Debug\ejercicio.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\obj\Debug\ejercicio.csproj.Up2Date
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\obj\Debug\ejercicio.exe
+C:\Users\UCLAB824\source\repos\prbbl\ejercicio\obj\Debug\ejercicio.pdb

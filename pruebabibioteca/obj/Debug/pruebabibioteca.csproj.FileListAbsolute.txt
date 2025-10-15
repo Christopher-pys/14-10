@@ -1,0 +1,6 @@
+C:\Users\UCLAB824\source\repos\prbbl\pruebabibioteca\bin\Debug\pruebabibioteca.dll
+C:\Users\UCLAB824\source\repos\prbbl\pruebabibioteca\bin\Debug\pruebabibioteca.pdb
+C:\Users\UCLAB824\source\repos\prbbl\pruebabibioteca\obj\Debug\pruebabibioteca.csproj.AssemblyReference.cache
+C:\Users\UCLAB824\source\repos\prbbl\pruebabibioteca\obj\Debug\pruebabibioteca.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB824\source\repos\prbbl\pruebabibioteca\obj\Debug\pruebabibioteca.dll
+C:\Users\UCLAB824\source\repos\prbbl\pruebabibioteca\obj\Debug\pruebabibioteca.pdb
